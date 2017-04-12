@@ -9,5 +9,5 @@ Robot had to be build from Lego Mindstorms EV3 kit that was supplied to each tea
   
 ## About project
 This project is the result of one of the participating teams. The author of this project are Matej Jeglič and Peter Krapež. The plan was to develop advance algorithms for autonomous racing robot in Matlab and later translate code in programming language RobotC which is supported by Lego Mindstorms EV3 controller unit.  
-
-
+This [repository](https://github.com/matejjeglic/LEGO-Masters-2017-Slovenia.git) contains only Matlab part. The authors build 2D environment with racetrack, obstacles and a racing robot. Different algorithms can be tested and developed using this race simulation.  
+  
